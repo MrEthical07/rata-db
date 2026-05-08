@@ -1,5 +1,6 @@
 # Build outputs
 build/
+
 **/build/
 cmake-build-*/
 CMakeCache.txt
@@ -33,3 +34,7 @@ compile_commands.json
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# Runtime-generated database artifacts
+data/
+RATA-DB/data/

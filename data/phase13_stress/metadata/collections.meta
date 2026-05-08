@@ -1,8 +1,0 @@
-# RATA collections metadata v1
-stress_bulk	../data/phase13_stress/stress_bulk.rcol	19	1778217064
-stress_deletes	../data/phase13_stress/stress_deletes.rcol	4	1778217069
-stress_history	../data/phase13_stress/stress_history.rcol	3	1778217070
-stress_multi_a	../data/phase13_stress/stress_multi_a.rcol	1	1778217070
-stress_multi_c	../data/phase13_stress/stress_multi_c.rcol	1	1778217070
-stress_restart	../data/phase13_stress/stress_restart.rcol	1	1778217071
-stress_updates	../data/phase13_stress/stress_updates.rcol	2	1778217068
